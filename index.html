@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio Quality &amp; Prosody Evaluation | Tarnajit Okram</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: #24292f; background: #f6f8fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px 20px; }
+    main { max-width: 840px; margin: auto; padding: 32px; background: #fff; border: 1px solid #d0d7de; border-radius: 14px; }
+    h1 { font-size: clamp(24px, 4vw, 32px); line-height: 1.25; margin: 0 0 8px; }
+    .byline { color: #57606a; margin: 0 0 28px; }
+    .samples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .sample { border: 1px solid #d0d7de; border-radius: 10px; padding: 20px; }
+    h2 { margin: 0 0 16px; font-size: 18px; }
+    audio { display: block; width: 100%; min-width: 0; }
+    .links { margin-top: 26px; display: flex; gap: 18px; flex-wrap: wrap; }
+    a { color: #0969da; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, audio:focus-visible { outline: 3px solid #0969da; outline-offset: 3px; }
+    @media (max-width: 600px) { body { padding: 20px 12px; } main { padding: 20px; } .samples { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Audio Quality &amp; Prosody Evaluation</h1>
+    <p class="byline">Tarnajit Okram · Portfolio project</p>
+    <div class="samples">
+      <section class="sample" aria-labelledby="human">
+        <h2 id="human">Human voice sample</h2>
+        <audio controls preload="metadata" aria-labelledby="human">
+          <source src="Human_Voice.wav" type="audio/wav">
+          Your browser does not support audio playback. <a href="Human_Voice.wav">Open the WAV file.</a>
+        </audio>
+      </section>
+      <section class="sample" aria-labelledby="synthetic">
+        <h2 id="synthetic">Synthetic voice sample</h2>
+        <audio controls preload="metadata" aria-labelledby="synthetic">
+          <source src="AI_Voice.wav" type="audio/wav">
+          Your browser does not support audio playback. <a href="AI_Voice.wav">Open the WAV file.</a>
+        </audio>
+      </section>
+    </div>
+    <nav class="links" aria-label="Project links">
+      <a href="Audio_Quality_Prosody_Evaluation.pdf">View portfolio report</a>
+      <a href="https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation">Back to GitHub project</a>
+    </nav>
+  </main>
+  <script>
+    const players = Array.from(document.querySelectorAll("audio"));
+    players.forEach(player => player.addEventListener("play", () => {
+      players.forEach(other => { if (other !== player) other.pause(); });
+    }));
+  </script>
+</body>
+</html>
