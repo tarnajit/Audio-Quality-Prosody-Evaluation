@@ -21,8 +21,8 @@ The synthetic voice was faster, more robotic and monotonous compared to the huma
 
 ## Project Deliverables
 - [Portfolio Report](Audio_Quality_Prosody_Evaluation.pdf)
-- [Human Voice Sample](Human_Voice.wav)
-- [Synthetic Voice Sample](AI_Voice.wav)
+- [Human Voice Sample (WAV)](https://raw.githubusercontent.com/tarnajit/Audio-Quality-Prosody-Evaluation/main/Human_Voice.wav)
+- [Synthetic Voice Sample (WAV)](https://raw.githubusercontent.com/tarnajit/Audio-Quality-Prosody-Evaluation/main/AI_Voice.wav)
 
 ## Author
 Tarnajit Okram | Data Analyst & AI Data Annotator
