@@ -20,6 +20,7 @@ The synthetic voice was faster, more robotic and monotonous compared to the huma
 - Microsoft Speech Synthesis
 
 ## Project Deliverables
+- [Play both voice samples in your browser](https://tarnajit.github.io/Audio-Quality-Prosody-Evaluation/)
 - [Portfolio Report](Audio_Quality_Prosody_Evaluation.pdf)
 - [Human Voice Sample (WAV)](https://raw.githubusercontent.com/tarnajit/Audio-Quality-Prosody-Evaluation/main/Human_Voice.wav)
 - [Synthetic Voice Sample (WAV)](https://raw.githubusercontent.com/tarnajit/Audio-Quality-Prosody-Evaluation/main/AI_Voice.wav)
